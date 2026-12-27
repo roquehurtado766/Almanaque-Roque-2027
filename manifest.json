@@ -1,0 +1,23 @@
+{
+  "name": "Almanaque Roque 2027",
+  "short_name": "Roque 2027",
+  "description": "Almanaque 2027 vertical de pantalla fija con 12 fondos mensuales.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e141b",
+  "theme_color": "#0e141b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
